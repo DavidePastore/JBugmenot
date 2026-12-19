@@ -3,6 +3,10 @@ JBugmenot
 [![Continuous Integration](https://github.com/DavidePastore/JBugmenot/actions/workflows/workflow.yml/badge.svg?branch=master)](https://github.com/DavidePastore/JBugmenot/actions/workflows/workflow.yml)
 [![Known Vulnerabilities](https://snyk.io/test/github/davidepastore/jbugmenot/badge.svg)](https://snyk.io/test/github/davidepastore/jbugmenot)
 
+> [!WARNING]
+> **This project is no longer maintained and the repository is archived.**
+> The BugMeNot website (bugmenot.com) has shut down, so this library can no longer fetch accounts.
+
 Java [Bugmenot](http://www.bugmenot.com/) library to find account and password for various sites.
 
 
